@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap');
+
+body {
+    background-color: rgb(255, 193, 149);
+}
+
+.left_polgon {
+    border: 0.26vw solid rgb(247, 80, 25);
+    width: 5%;
+    height: 100%;
+    background-color: rgb(247, 118, 25);
+    position: absolute;
+    top: 0 ; 
+    left: 0;
+}
+.right_polgon {
+    border: 0.26vw solid rgb(247, 80, 25);
+    width: 5%;
+    height: 100%;
+    background-color: rgb(247, 118, 25);
+    position: absolute;
+    top: 0 ; 
+    right: 0;
+}
+header{
+    border: 0.26vw solid rgb(247, 162, 25);
+    outline: 0.469vw solid rgb(247, 80, 25);
+    display: flex;
+    justify-content: baseline;
+    width: 27.083vw;
+    height: 6.25vw;
+    position: absolute;
+    top: 3% ; 
+    left: 7%;
+    border-radius: 0.521vw;
+    padding: 0.521vw;
+}
+.title{
+    font-family: 'Nunito', sans-serif;
+    font-size: 2.448vw;
+}
+.wypelnienie{
+    width: 0.781vw;
+}
+.wypelnienie_strony_tekstem {
+    position: absolute;
+    width: 36.979vw;
+    top: 25% ; 
+    left: 7%;
+}
+.text1{
+    font-size: 1.302vw;
+    font-family: 'Nunito', sans-serif;
+
+}
+.instruction{
+    border: 0.26vw rgb(247, 162, 25) solid ;
+    outline: 0.469vw rgb(247, 80, 25) solid ;
+    width: 26.562vw;
+    height: 7.812vw;
+    position: absolute;
+    top: 75% ; 
+    left: 7%;
+    border-radius: 0.521vw;
+    padding: 0.521vw;
+}
+h2{
+    font-family: 'Nunito', sans-serif;
+    font-size: 1.4vw;
+}
+.link_do_stringla{
+    font-family: 'Nunito', sans-serif;
+    color:black;
+}
+.przycisk_link{
+    border: 0.26vw solid rgb(28, 128, 147);
+    outline: 0.469vw solid rgb(50, 57, 76);
+    position: absolute;
+    border-radius: 0.521vw;
+    padding: 0.521vw;
+   
+}
+.przycisk_link_tekst{
+    color:  rgb(247, 47, 25);
+    font-size: 1.4vw;
+    text-decoration: none;
+}
+
+#map {
+
+    height: 20.5vw;
+    width:  20.5vw;
+    position: relative;
+    border-radius: 0.521vw;
+    z-index: 10;
+
+}
+.obramowanie_mapy{
+    border: 0.26vw solid rgb(247, 162, 25);
+    outline: 0.469vw solid rgb(247, 80, 25);
+    width: 20.5vw;
+    height: 20.5vw;
+    position: absolute;
+    top: 3% ; 
+    left: 70%;
+    border-radius: 0.521vw;
+    padding: 0.26vw;
+}
+.obramowanie_mapy_2{
+    border: 0.26vw solid rgb(247, 162, 25);
+    outline: 0.469vw solid rgb(247, 80, 25);
+    width: 20.5vw;
+    height: 9.563vw;
+    position: absolute;
+    top: 50% ; 
+    left: 70%;
+    border-radius: 0.521vw;
+    padding: 0.26vw;
+}
+.text2{
+    font-family: 'Nunito', sans-serif;
+    font-size: 1.042vw;
+}
+.text_input{
+    background-color: rgb(255, 193, 149);
+    font-family: 'Nunito', sans-serif;
+    border: 0.104vw solid rgb(28, 128, 147);
+    outline: 0.052vw solid rgb(50, 57, 76);
+    border-radius: 0.521vw;
+    
+}
+.obramowanie_file{
+    border: 0.26vw solid rgb(247, 162, 25);
+    outline: 0.469vw solid rgb(247, 80, 25);
+    width: 20.5vw;
+    height: 5.125vw;
+    position: absolute;
+    top: 75% ; 
+    left: 70%;
+    border-radius: 0.521vw;
+    padding-top: 1.042vw;
+    padding-left: 1.042vw;
+    
+    
+}
+.file{
+    background-color: rgb(255, 193, 149);
+    font-family: 'Nunito', sans-serif;
+    border: 0.156vw solid rgb(28, 128, 147);
+    outline: 0.312vw solid rgb(50, 57, 76);
+    border-radius: 0.521vw;
+    height: 1.2vw;
+    width: 15vw;
+    font-size: 0.7vw;
+    position: absolute;
+    top: 1vw;
+}
+.file::file-selector-button{
+    border-radius: 0.521vw;
+    font-family: 'Nunito', sans-serif;
+    background-color: rgb(255, 193, 149);
+    border: 0.104vw solid rgb(247, 162, 25);
+    height: 1.2vw;
+    width: 4.7vw;
+    font-size: 0.7vw;
+}
+.button{
+    position: absolute;
+    bottom: 10%;
+    left: 0%;
+    inset: auto auto 10% 1.2vw; 
+    font-size: 1.3vw;
+    color: rgb(247, 47, 25);
+    background-color: rgb(255, 193, 149);
+    border: 0.156vw solid rgb(28, 128, 147);
+    outline: 0.312vw solid rgb(50, 57, 76);
+    border-radius: 0.521vw;
+    font-family: 'Nunito', sans-serif;
+}
+.button2{
+    position: absolute;
+    
+    inset: auto auto 10% 6vw; 
+    font-size: 1.3vw;
+    color: rgb(247, 47, 25);
+    background-color: rgb(255, 193, 149);
+    border: 0.156vw solid rgb(28, 128, 147);
+    outline: 0.312vw solid rgb(50, 57, 76);
+    border-radius: 0.521vw;
+    font-family: 'Nunito', sans-serif;
+}
+.obramowanie_results{
+    border: 0.26vw solid rgb(247, 162, 25);
+    outline: 0.469vw solid rgb(247, 80, 25);
+    width: 20vw;
+    height: 7.380vw;
+    position: absolute;
+    top: 75% ; 
+    left: 42.5%;
+    border-radius: 0.521vw;
+    
+}
+.text_results{
+    border: 0.26vw solid rgb(247, 162, 25);
+    border-radius: 0.521vw;
+    border-bottom-left-radius:0 ;
+    position: absolute;
+    left: -0.25vw;
+    top: -1.25vw;
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    font-family: 'Nunito', sans-serif;
+    font-size: 1vw;
+
+    
+}
+#result{
+    font-family: 'Nunito', sans-serif;
+    position: absolute;
+    top: 3vw;
+    font-size: 1vw;
+}

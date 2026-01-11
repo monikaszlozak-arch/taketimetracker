@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TakeTimeTracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="icon" type="image/png"  href="logo.png">
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+
+</head>
+<body>
+    <header>
+        <h1 class="title">TakeTimeTracker</h1>
+        <div class="wypelnienie"></div>
+        <img class="logo"src="logo.png" />
+    </header>
+
+    <div class="wypelnienie_strony_tekstem">
+        <p class="text1">This website allows you to check how much time you’ve spent in a selected location based on your Google Takeout data. You upload your location history file, choose points on the map, and the application automatically analyzes all visits and calculates the total time spent there. The project is inspired by a video from “Stirling – Ciekawostki i Technologie,” specifically his YouTube episode: <a target="_blank" rel="noopener noreferrer" class="link_do_stringla" href="https://www.youtube.com/watch?v=LABrts8jBAI">https://www.youtube.com/watch?v=LABrts8jBAI</a> . The original program that this site is based on is a console tool running in a Node.js  environment, which sparked the idea to create a more accessible web version. </p>
+    </div>
+    <div class="instruction">
+        <h2>How to dowland Google Takeout data :</h2>
+        <div class="przycisk_link">
+            <a class="przycisk_link_tekst"  href="instruction.html">instruction</a>
+        </div>
+    </div>
+    <div class="obramowanie_mapy">
+        <div id="map"></div>
+    </div>
+    <div class="obramowanie_mapy_2">
+        <p class="text2">Click on the map to create a circle. The app will calculate how long you stayed within that area. Circle radius (in meters):</p>
+        <input id="text_input" class="text_input" , value="50" type="text"> 
+    </div>
+    <div class="obramowanie_file">
+        <input id="file" accept=".json" class="file" type="file"> 
+        <button class="button" onclick="Read()">Start</button>
+        <button class="button2" onclick="Read(what=1)">Point map</button>
+    </div>
+
+    <div class="obramowanie_results">
+        <p class="text_results">Results</p>
+        <div id="result">time :</div>
+    </div>
+    <div class="left_polgon"></div>
+    <div class="right_polgon"></div>
+    <script src="script.js"></script>
+</body>
+</html>

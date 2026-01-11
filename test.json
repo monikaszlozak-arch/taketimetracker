@@ -1,0 +1,58 @@
+{
+  "locations": [
+    {
+      "latitudeE7": 523000000,
+      "longitudeE7": 211000000,
+      "accuracy": 50,
+      "timestampMs": "1698400800000"
+    },
+    {
+      "latitudeE7": 523000000,
+      "longitudeE7": 211000000,
+      "accuracy": 20,
+      "timestampMs": "1698402600000"
+    },
+    {
+      "latitudeE7": 522297000,
+      "longitudeE7": 210122000,
+      "accuracy": 15,
+      "timestampMs": "1698404400000"
+    },
+    {
+      "latitudeE7": 522297050,
+      "longitudeE7": 210122050,
+      "accuracy": 10,
+      "timestampMs": "1698408000000"
+    },
+    {
+      "latitudeE7": 522296950,
+      "longitudeE7": 210121950,
+      "accuracy": 12,
+      "timestampMs": "1698411600000"
+    },
+    {
+      "latitudeE7": 522297000,
+      "longitudeE7": 210122000,
+      "accuracy": 15,
+      "timestampMs": "1698426000000"
+    },
+    {
+      "latitudeE7": 522297100,
+      "longitudeE7": 210122100,
+      "accuracy": 18,
+      "timestampMs": "1698429600000"
+    },
+    {
+      "latitudeE7": 522297000,
+      "longitudeE7": 210122000,
+      "accuracy": 15,
+      "timestampMs": "1698433200000"
+    },
+    {
+      "latitudeE7": 523500000,
+      "longitudeE7": 211500000,
+      "accuracy": 100,
+      "timestampMs": "1698433500000"
+    }
+  ]
+}

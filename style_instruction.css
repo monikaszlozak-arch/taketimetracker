@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&display=swap');
+
+body {
+    background-color: rgb(255, 193, 149);
+}
+
+.left_polgon {
+    border: 0.26vw solid rgb(247, 80, 25);
+    width: 5%;
+    height: 100%;
+    background-color: rgb(247, 118, 25);
+    position: absolute;
+    top: 0 ; 
+    left: 0;
+}
+.right_polgon {
+    border: 0.26vw solid rgb(247, 80, 25);
+    width: 5%;
+    height: 100%;
+    background-color: rgb(247, 118, 25);
+    position: absolute;
+    top: 0 ; 
+    right: 0;
+}
+header{
+    border: 0.26vw solid rgb(247, 162, 25);
+    outline: 0.469vw solid rgb(247, 80, 25);
+    display: flex;
+    justify-content: baseline;
+    width: 41.7vw;
+    height: 6.771vw;
+    position: absolute;
+    top: 3% ; 
+    left: 7%;
+    border-radius:  0.521vw;
+    padding: 0.521vw;
+}
+.title{
+    font-family: 'Nunito', sans-serif;
+    font-size: 2.448vw;
+}
+.wypelnienie{
+    width: 0.8vw;
+}
+.wypelnienie_strony_tekstem {
+    position: absolute;
+    width: 40vw;
+    top: 25% ; 
+    left: 7%;
+}
+.text1{
+    font-size: 1.302vw;
+    font-family: 'Nunito', sans-serif;
+}
+
+.link{
+    font-family: 'Nunito', sans-serif;
+    color:  rgb(0, 17, 23);
+    font-size: 1.562vw;
+    text-decoration: none;
+}
+.down_polgon {
+    border: 0.26vw solid rgb(247, 80, 25);
+    width: 100%;
+    height: 9%;
+    background-color: rgb(247, 118, 25);
+    position: absolute;
+    top: 91% ; 
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.button{
+    border: 0.26vw solid rgb(28, 128, 147);
+    outline: 0.469vw solid rgb(50, 57, 76);
+    border-radius: 3% ;
+    width: 5%;
+    height: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
